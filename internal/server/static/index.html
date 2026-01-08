@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>System Monitor - Watch</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🖥️ System Monitor</h1>
+
+        <div class="status-section">
+            <h2>System Status</h2>
+            <div class="status-card">
+                <div class="status-item">
+                    <span class="label">Uptime:</span>
+                    <span class="value" id="uptime">Loading...</span>
+                </div>
+                <div class="status-item">
+                    <span class="label">Running Processes:</span>
+                    <span class="value" id="process-count">Loading...</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="processes-section">
+            <h2>Running Processes</h2>
+            <div class="search-box">
+                <input type="text" id="search" placeholder="Search processes...">
+            </div>
+            <div class="process-list" id="processes">
+                <p>Loading processes...</p>
+            </div>
+        </div>
+
+        <div class="controls-section">
+            <h2>System Controls</h2>
+            <button id="shutdown-btn" class="btn btn-danger">🛑 Shutdown</button>
+            <button id="reboot-btn" class="btn btn-warning">🔄 Reboot</button>
+        </div>
+
+        <div class="logs-section">
+            <h2>Live Log</h2>
+            <div class="logs" id="logs">
+                <p>Waiting for events...</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
